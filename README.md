@@ -1,5 +1,8 @@
 # pregnancy-butler：孕期健康管家 Agent（MVP 骨架）
 
+
+> **生态**：底座 [agent-base](https://github.com/tianqishi1/agent-base) · 评测 [eval-pipeline](https://github.com/tianqishi1/eval-pipeline) · 技能 [marketing-skills-cn](https://github.com/tianqishi1/marketing-skills-cn)
+
 基于自研 [agent-base](https://github.com/tianqishi1/agent-base) 底座的孕期健康管家，按《孕期健康管家 Agent 产品方案与技术实现方案 V1.1》落地。
 **内核零改动**：一个 YAML + 一个工具文件 + 业务层外围服务。
 
@@ -28,14 +31,14 @@ scripts/demo_offline.py      # 端到端离线演示
 ## 快速开始（复用 agent-base 的 venv）
 
 ```powershell
-D:\codex\agent-base\.venv\Scripts\python.exe -m pip install -e D:\codex\pregnancy-butler --no-deps
-D:\codex\agent-base\.venv\Scripts\python.exe -m pip install httpx   # TestClient 需要
+agent-base\.venv\Scripts\python.exe -m pip install -e pregnancy-butler --no-deps
+agent-base\.venv\Scripts\python.exe -m pip install httpx   # TestClient 需要
 
 # 离线回归（26 个用例）
-D:\codex\agent-base\.venv\Scripts\python.exe -m pytest D:\codex\pregnancy-butler\tests -v
+agent-base\.venv\Scripts\python.exe -m pytest pregnancy-butler\tests -v
 
 # 端到端演示（无需 key）
-D:\codex\agent-base\.venv\Scripts\python.exe D:\codex\pregnancy-butler\scripts\demo_offline.py
+agent-base\.venv\Scripts\python.exe pregnancy-butler\scripts\demo_offline.py
 ```
 
 接真实模型：复制 `.env.example` 为 `.env` 填入 `DASHSCOPE_API_KEY`，
