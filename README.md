@@ -57,3 +57,7 @@ D:\codex\agent-base\.venv\Scripts\python.exe D:\codex\pregnancy-butler\scripts\d
 3. 算法备案与生成式 AI 合规评估；敏感个人信息单独同意流程。
 4. 微信订阅消息触达替换 scheduler 的通知列表 stub；V1 加 /chat/stream。
 5. SQLite -> PostgreSQL，trace 迁库并加访问审批。
+
+## License
+
+MIT，与 [agent-base](https://github.com/tianqishi1/agent-base) 一致。医学相关内容（红旗清单、参考范围、指南语料）为草案，仅供工程演示，不构成医疗建议。
