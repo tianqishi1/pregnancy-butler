@@ -1,0 +1,16 @@
+# runtime data (demo db, sessions, traces) - never commit
+data/
+*.db
+.env
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# one-off build helpers
+scripts/_patch_*.py
+scripts/patch_skeleton.py
+scripts/_readme_link.py
